@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "294253803891",
+    "project_id": "simple-location-firestore",
+    "storage_bucket": "simple-location-firestore.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294253803891:android:4cf58d793265a6c890ed06",
+        "android_client_info": {
+          "package_name": "com.example.simplelocationfirestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgmWvPiOWCQ6Pz8AWk8zTvYKMBHN-dSAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
